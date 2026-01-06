@@ -1,0 +1,4 @@
+comment = 'force CREATE TABLE to create UNLOGGED tables'
+default_version = '1.0'
+module_pathname = '$libdir/pg_force_unlogged_create_table'
+relocatable = true
