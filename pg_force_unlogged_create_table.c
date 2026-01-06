@@ -57,6 +57,8 @@ force_unlogged_on_rangevar(RangeVar *relation)
 		return;
 
 	relation->relpersistence = RELPERSISTENCE_UNLOGGED;
+	ereport(NOTICE,
+			(errmsg("CREATE TABLE command modified to add UNLOGGED")));
 }
 
 static void
